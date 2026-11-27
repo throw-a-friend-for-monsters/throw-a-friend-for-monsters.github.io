@@ -1,0 +1,50 @@
+[
+  {
+    "enabled": true,
+    "slug": "guides",
+    "pageType": "hub",
+    "navLabel": "Guides",
+    "title": "Throw a Friend for Monsters Guides",
+    "description": "Every Throw a Friend for Monsters guide on this site in one place: Throw a Friend for Monsters Ropes And Zones, Throw a Friend for Monsters AFK Income, Throw a…",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Index",
+      "heading": "Throw a Friend for Monsters Guides",
+      "lead": "All 4 Throw a Friend for Monsters guides pages, grouped in one list. Each link opens a dedicated page."
+    },
+    "sections": [
+      {
+        "id": "all-pages",
+        "heading": "All Throw a Friend for Monsters Guides",
+        "intro": "Pick a topic below. New Throw a Friend for Monsters pages in this section are added here as soon as they are published.",
+        "links": [
+          {
+            "label": "Throw a Friend for Monsters Ropes And Zones",
+            "slug": "rope-zone",
+            "description": "Understand how ropes and zones work in Throw a Friend for Monsters, compare rope upgrades with Throw Power, plan distance goals. Includes full tables and tips."
+          },
+          {
+            "label": "Throw a Friend for Monsters AFK Income",
+            "slug": "afk-income",
+            "description": "Learn how to check AFK income in Throw a Friend for Monsters, assess what the game confirms, collect or use earnings if available, and avoid unsupported claims."
+          },
+          {
+            "label": "Throw a Friend for Monsters Friend Luck",
+            "slug": "luck",
+            "description": "Explore friend luck in Throw a Friend for Monsters, learn how to play with another person, distinguish luck from Throw Power, and verify any claimed bonus."
+          },
+          {
+            "label": "Throw a Friend for Monsters Co-op",
+            "slug": "co-op",
+            "description": "Learn how co-op works in Throw a Friend for Monsters, when to invite a friend, how solo progress fits. Includes updated reference tables and progression tips."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "screenshots": [],
+    "relatedSlugs": [],
+    "lastReviewed": "2026-11-27"
+  }
+]

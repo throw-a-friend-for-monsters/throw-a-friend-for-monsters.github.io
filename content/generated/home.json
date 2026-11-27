@@ -1,0 +1,226 @@
+{
+  "enabled": true,
+  "slug": "",
+  "pageType": "home",
+  "title": "Throw a Friend for Monsters: 2026 Complete Guide (Roblox)",
+  "description": "Start with verified basics for Throw a Friend for Monsters: learn the core loop, progression systems, beginner priorities. Updated with full tables and tips.",
+  "navVisible": true,
+  "hero": {
+    "eyebrow": "Throw a Friend for Monsters Wiki & Guide",
+    "heading": "Throw a Friend for Monsters: Beginner Guide and Verified Game Facts",
+    "lead": "Throw a Friend for Monsters is a Roblox experience by Yeet Lab built around throwing a friend, collecting monsters, and using monster earnings to support progression. The official description says players can train with a friend to gain Throw Power and use better ropes to catch rarer monsters. It also describes reaching new zones with rarer monsters and earning money while away. The sections below explain the confirmed gameplay loop, connect each listed progression system to its stated purpose, and show where to find focused guides for ropes, Throw Power, income, co-op, and codes.",
+    "supportingText": "",
+    "primaryLink": {
+      "label": "Open Codes",
+      "slug": "codes"
+    },
+    "secondaryLink": {
+      "label": "Open official game page",
+      "url": "https://www.roblox.com/games/135753683017288"
+    }
+  },
+  "sections": [
+    {
+      "id": "how-throwing-and-monster-collection-work",
+      "heading": "How Throwing and Monster Collection Work",
+      "intro": "The official game description presents a simple progression loop: throw a friend, lure and collect monsters, then earn money from the monsters you have collected. It does not give specific controls or collection requirements, so use the in-game prompts to follow each action.",
+      "paragraphs": [
+        "Monsters come from different zones, and the description says new zones contain scarier and rarer monsters. Better ropes are also described as helping you catch rarer monsters, linking rope upgrades and zone progression to monster collection without specifying costs or unlock thresholds.",
+        "Collected monsters earn money even while you are away. The listing does not explain how earnings are calculated or what offline limits apply, so check your in-game balance when you return before deciding what to buy next."
+      ],
+      "table": {
+        "caption": "Throw a Friend for Monsters at a Glance",
+        "columns": [
+          "Topic",
+          "What you'll find"
+        ],
+        "rows": [
+          [
+            "How Throwing and Monster Collection Work",
+            "The official game description presents a simple progression loop: throw a friend, lure and collect monsters, then earn money from the monsters you…"
+          ],
+          [
+            "What Training, Ropes, and Friend Luck Are Said to Do",
+            "The official description gives three separate purposes for these mechanics."
+          ],
+          [
+            "What the Game Listing Confirms About the Experience",
+            "To join the official experience, search Roblox for Throw a Friend for Monsters and check that the creator credit reads Yeet Lab before pressing Play."
+          ],
+          [
+            "Find Focused Guides for Codes and Progression",
+            "The official Roblox description for Throw a Friend for Monsters lists 1MVISITS."
+          ]
+        ]
+      },
+      "bullets": [
+        "Throw your friend as far as you can.",
+        "Lure and collect monsters in different zones.",
+        "Use monster earnings to support progression, including buying better ropes."
+      ]
+    },
+    {
+      "id": "what-training-ropes-and-friend-luck-are-said-to-do",
+      "heading": "What Training, Ropes, and Friend Luck Are Said to Do",
+      "intro": "The official description gives three separate purposes for these mechanics. Training with a friend as a dumbbell increases Throw Power, better ropes help catch rarer monsters, and throwing a real friend grants extra luck. It does not give upgrade amounts or explain how much luck changes, so use these descriptions as a guide to each feature’s role rather than a measure of its strength.",
+      "paragraphs": [
+        "Training is the listed route for gaining Throw Power. Players looking for training steps or throwing-distance progression can continue to the dedicated Throw Power guide. The description does not specify training controls, requirements, or how quickly power increases.",
+        "Ropes are tied to catching rarer monsters. The ropes and zones guide covers that progression topic, while this overview keeps the confirmed point simple: better ropes are described as helping with rarer catches. No specific rope rankings or catch rates are stated here.",
+        "The listing also distinguishes a real friend from the training reference: throwing a real friend is associated with extra luck. For details focused on that benefit, see the friend luck guide. The description does not quantify the bonus or state whether it affects every monster encounter."
+      ]
+    },
+    {
+      "id": "what-the-game-listing-confirms-about-the-experience",
+      "heading": "What the Game Listing Confirms About the Experience",
+      "intro": "To join the official experience, search Roblox for Throw a Friend for Monsters and check that the creator credit reads Yeet Lab before pressing Play. If several results have similar names, use the creator credit to pick the right listing rather than relying on the thumbnail alone.",
+      "paragraphs": [
+        "Yeet Lab’s description explains what the main features are for, but it does not spell out the controls, upgrade prices, or exact requirements for reaching individual zones. If you’re deciding what to buy or where to go next, check the price or requirement shown in your session before spending money or changing course."
+      ]
+    },
+    {
+      "id": "find-focused-guides-for-codes-and-progression",
+      "heading": "Find Focused Guides for Codes and Progression",
+      "intro": "The official Roblox description for Throw a Friend for Monsters lists 1MVISITS. Check the codes page for its current status and how to redeem it. A code appearing in the game description does not guarantee it still works.",
+      "paragraphs": [
+        "For progression questions, start with the guide that matches your next decision: training for a longer throw, buying a rope, reaching a new zone, or deciding what to prioritize next."
+      ],
+      "bullets": [
+        "Open the Throw Power guide if you want to train for longer throws and understand what that training improves.",
+        "Use the ropes and zones guide if you are weighing a rope upgrade or want to know where to look for rarer monsters.",
+        "Read the AFK income guide to understand what earns money while you are away and how those earnings fit into your next upgrade decision.",
+        "Start with the co-op guide if you are setting up a session with a friend and want to know how playing together works.",
+        "Go to the friend luck guide if you already have a partner and want to understand the luck benefit of throwing a real friend.",
+        "Check the progression tier list when you have several possible upgrades and want to compare which goals to tackle first.",
+        "Visit the updates page for patch notes or to check when a particular change was introduced."
+      ]
+    },
+    {
+      "id": "guide-directory-codes",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Throw a Friend for Monsters Codes & Rewards",
+      "intro": "Dedicated Throw a Friend for Monsters Codes & Rewards pages for Throw a Friend for Monsters players.",
+      "links": [
+        {
+          "label": "Throw a Friend for Monsters Codes",
+          "slug": "codes",
+          "description": "Check verified Throw a Friend for Monsters codes, reward status, redemption steps, and troubleshooting. Includes updated reference tables and progression tips."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-updates",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Throw a Friend for Monsters Updates & News",
+      "intro": "Dedicated Throw a Friend for Monsters Updates & News pages for Throw a Friend for Monsters players.",
+      "links": [
+        {
+          "label": "Throw a Friend for Monsters Update",
+          "slug": "updates",
+          "description": "Follow Throw a Friend for Monsters update news with a dated history, confirmed changes, source-checking guidance, and practical steps to review after a patch."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-guides",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Throw a Friend for Monsters Guides",
+      "intro": "Every Throw a Friend for Monsters Guides page, plus the full index for this topic.",
+      "links": [
+        {
+          "label": "Throw a Friend for Monsters Ropes And Zones",
+          "slug": "rope-zone",
+          "description": "Understand how ropes and zones work in Throw a Friend for Monsters, compare rope upgrades with Throw Power, plan distance goals. Includes full tables and tips."
+        },
+        {
+          "label": "Throw a Friend for Monsters AFK Income",
+          "slug": "afk-income",
+          "description": "Learn how to check AFK income in Throw a Friend for Monsters, assess what the game confirms, collect or use earnings if available, and avoid unsupported claims."
+        },
+        {
+          "label": "Throw a Friend for Monsters Friend Luck",
+          "slug": "luck",
+          "description": "Explore friend luck in Throw a Friend for Monsters, learn how to play with another person, distinguish luck from Throw Power, and verify any claimed bonus."
+        },
+        {
+          "label": "Throw a Friend for Monsters Co-op",
+          "slug": "co-op",
+          "description": "Learn how co-op works in Throw a Friend for Monsters, when to invite a friend, how solo progress fits. Includes updated reference tables and progression tips."
+        },
+        {
+          "label": "All Throw a Friend for Monsters Guides",
+          "slug": "guides",
+          "description": "Index of every Throw a Friend for Monsters Guides page."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-lists",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Throw a Friend for Monsters Tier Lists & Rankings",
+      "intro": "Dedicated Throw a Friend for Monsters Tier Lists & Rankings pages for Throw a Friend for Monsters players.",
+      "links": [
+        {
+          "label": "Throw a Friend for Monsters Tier List",
+          "slug": "tier-list",
+          "description": "Compare progression priorities in this Throw a Friend for Monsters tier list, with early-, mid-, and late-game guidance for ropes, zones, earnings. Read more."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-database",
+      "eyebrow": "Guides & Wiki",
+      "heading": "Throw a Friend for Monsters Database",
+      "intro": "Dedicated Throw a Friend for Monsters Database pages for Throw a Friend for Monsters players.",
+      "links": [
+        {
+          "label": "Throw a Friend for Monsters Throw Power",
+          "slug": "powers",
+          "description": "Learn how Throw Power training works in Throw a Friend for Monsters, when to train or throw, how ropes and zones fit in, and how to track progress reliably."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do you play Throw a Friend for Monsters on Roblox?",
+      "answer": "The game description says to throw a friend, lure and collect monsters from different zones, and earn money from those monsters while away. It also lists training with a friend to gain Throw Power and buying better ropes to catch rarer monsters."
+    },
+    {
+      "question": "What does training with a friend do?",
+      "answer": "The official description says training with a friend as a dumbbell increases Throw Power. It does not give a training amount or specify a required duration, so check the in-game prompts for the available training interaction."
+    },
+    {
+      "question": "What does the official game description say about ropes?",
+      "answer": "It says better ropes help catch rarer monsters. The description does not list rope names, prices, or catch requirements. For focused progression coverage, see the ropes and zones guide."
+    }
+  ],
+  "screenshots": [],
+  "sources": [
+    {
+      "url": "https://www.roblox.com/games/135753683017288",
+      "title": "[🏴‍☠️] Throw a Friend for Monsters",
+      "sourceType": "official"
+    },
+    {
+      "url": "https://throwafriendformonsters.wiki/",
+      "title": "Throw a Friend for Monsters Wiki: Roblox Codes (Nov 2026)",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://throw-a-friend-for-monsters.wiki/",
+      "title": "Throw a Friend for Monsters Wiki: Beginner Guide &amp; Training",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://throwafriendformonsterswiki.wiki/",
+      "title": "Throw a Friend for Monsters Wiki: Complete Roblox Guide",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://www.roblox.com/games/135753683017288",
+      "title": "Throw a Friend for Monsters Official Mechanics & Early-Bird Reference",
+      "sourceType": "guide"
+    }
+  ],
+  "lastReviewed": "2026-11-27"
+}

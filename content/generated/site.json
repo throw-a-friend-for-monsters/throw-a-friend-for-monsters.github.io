@@ -1,0 +1,71 @@
+{
+  "readyForLaunch": true,
+  "siteName": "Throw a Friend for Monsters Guide",
+  "shortName": "Throw a Friend for Monsters",
+  "description": "Start with verified basics for Throw a Friend for Monsters: learn the core loop, progression systems, beginner priorities. Updated with full tables and tips.",
+  "language": "en",
+  "locale": "en_US",
+  "authorName": "Editorial Team",
+  "theme": {
+    "preset": "obsidian-red",
+    "overrides": {
+      "background": "217 29% 9%",
+      "foreground": "0 0% 99%",
+      "card": "217 29% 14%",
+      "card-foreground": "0 0% 99%",
+      "primary": "213 94% 68%",
+      "primary-foreground": "0 0% 0%",
+      "secondary": "217 29% 20%",
+      "muted": "217 29% 17%",
+      "muted-foreground": "0 0% 99%",
+      "border": "217 29% 25%",
+      "radius": ".4rem",
+      "card-shadow": "none",
+      "hero-gradient": "none",
+      "background-pattern": "none",
+      "font-sans": "\"Source Sans 3\", ui-sans-serif, system-ui, sans-serif",
+      "font-heading": "\"Source Sans 3\", ui-sans-serif, system-ui, sans-serif",
+      "heading-weight": "600",
+      "heading-letter-spacing": "-0.015em"
+    },
+    "skin": "wiki",
+    "headerStyle": "solid",
+    "componentStyle": "rounded",
+    "accentColorId": "default",
+    "colorMode": "custom",
+    "background": "#10151D",
+    "accent": "#60A5FA",
+    "fontId": "source-sans"
+  },
+  "hosting": {
+    "siteUrl": "https://throw-a-friend-for-monsters.github.io",
+    "basePath": "",
+    "customDomain": null
+  },
+  "allowedExternalDomains": [
+    "www.roblox.com"
+  ],
+  "assets": {
+    "logo": "/images/throw-a-friend-for-monsters-logo.png",
+    "cover": "/images/throw-a-friend-for-monsters-cover.png",
+    "openGraph": "/images/throw-a-friend-for-monsters-og.svg",
+    "favicon": "/images/throw-a-friend-for-monsters-logo.png"
+  },
+  "game": {
+    "name": "Throw a Friend for Monsters",
+    "platform": "Roblox",
+    "developer": "Yeet Lab",
+    "genre": "Simulation",
+    "officialUrl": "https://www.roblox.com/games/135753683017288"
+  },
+  "seo": {
+    "titleTemplate": "%s | Throw a Friend for Monsters Guide"
+  },
+  "navigation": [
+    "codes",
+    "guides",
+    "updates",
+    "tier-list",
+    "powers"
+  ]
+}
